@@ -1,0 +1,8 @@
+MyLike Folio — an adapted version of the Folio reader (https://github.com/proclus381/folio).
+License: GNU General Public License v3.0 (see LICENSE and assets/type/LICENSES.txt).
+Vendored libraries keep their own notices (vendor/three MIT, vendor/pdf-lib MIT,
+vendor/pdfjs Apache-2.0).
+Modified for MyLike: three.js imports rewritten to relative paths; added
+js/mylike-bridge.js, js/mylike-chrome.js and js/zh.js, with MyLike integration
+changes in the Folio sources. Source: this repository;
+MyLike: https://github.com/hqing8156-prog/douyin-favorite-MyLike
